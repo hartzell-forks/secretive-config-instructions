@@ -1,6 +1,6 @@
 # git
 
-## Communicationw with git servers over SSH
+## Communication with git servers over SSH
 
 Follow the instructions in either [ssh](/apps/ssh.md) or your shell in [shells](/shells).
 
